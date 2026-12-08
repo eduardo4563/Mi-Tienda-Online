@@ -1,5 +1,7 @@
 # 🛍️ NÓMADA — Tienda Online Interactiva
 
+**[Ver demo](https://eduardodev1278.netlify.app/demo-tienda)**
+
 Aplicación frontend de comercio electrónico desarrollada como proyecto de portafolio.
 
 **NÓMADA** presenta una experiencia de compra moderna con catálogo de productos, búsqueda, filtros, favoritos, carrito y un proceso de checkout simulado.
